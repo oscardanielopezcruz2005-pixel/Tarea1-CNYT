@@ -82,7 +82,7 @@ Al ser una librería sin dependencias externas, basta con copiar `complejos.py` 
 
 ## Versionado
 
-Usamos [SemVer](http://semver.org/) para el versionado. Para ver las versiones disponibles, revisa las [tags de este repositorio](https://github.com/tu-usuario/tu-proyecto/tags).
+Usamos [SemVer](http://semver.org/) para el versionado.
 
 ## Funciones disponibles
 
