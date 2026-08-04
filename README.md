@@ -102,6 +102,3 @@ Usamos [SemVer](http://semver.org/) para el versionado. Para ver las versiones d
 
 * **Oscar** - Trabajo inicial - Escuela Colombiana de Ingeniería Julio Garavito
 
-## Licencia
-
-Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE.md](LICENSE.md) para más detalles
