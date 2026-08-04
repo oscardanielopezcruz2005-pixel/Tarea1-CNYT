@@ -105,7 +105,3 @@ Usamos [SemVer](http://semver.org/) para el versionado. Para ver las versiones d
 ## Licencia
 
 Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE.md](LICENSE.md) para más detalles
-
-## Agradecimientos
-
-* A la especificación del curs
