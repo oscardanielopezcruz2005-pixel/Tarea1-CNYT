@@ -98,7 +98,7 @@ Usamos [SemVer](http://semver.org/) para el versionado. Para ver las versiones d
 | `cartesiano(c1, c2)` | Convierte `c1` y `c2` de polar a cartesiano | 2 tuplas polares | tupla de tuplas cartesianas |
 | `retornarfasennumcomplejo(c1, c2)` | Calcula la fase de `c1` y la de `c2` | 2 tuplas cartesianas | tupla `(fase_c1, fase_c2)` |
 
-## Autores
+## Autor
 
-* **Oscar** - Trabajo inicial - Escuela Colombiana de Ingeniería Julio Garavito
+* **Oscar Daniel Lopez Cruz** - Trabajo inicial - Escuela Colombiana de Ingeniería Julio Garavito
 
